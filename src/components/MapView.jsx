@@ -1,6 +1,7 @@
 import { MapContainer, TileLayer, WMSTileLayer } from "react-leaflet";
 import "leaflet/dist/leaflet.css";
 import ClickHandler from "./ClickHandler";
+import Legend from "./Legend";
 
 export default function MapView({ setNdviData }) {
   return (
@@ -23,6 +24,8 @@ export default function MapView({ setNdviData }) {
 
         {/* Click handler */}
         <ClickHandler setNdviData={setNdviData} />
+
+        <Legend />
       </MapContainer>
     </div>
   );
